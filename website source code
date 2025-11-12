@@ -1,0 +1,300 @@
+import { Facebook, Twitter, Instagram, Linkedin } from "lucide-react"
+import Link from "next/link"
+
+export default function TheImpact() {
+  return (
+    <div className="min-h-screen bg-[#F9F9F9]">
+      {/* Header */}
+      <header className="border-b border-gray-200 bg-white">
+        <div className="mx-auto max-w-7xl px-6 py-4">
+          <div className="flex items-center justify-between">
+            {/* Logo */}
+            <Link href="/" className="flex items-center gap-2">
+              <span className="font-sans text-3xl font-bold text-emerald-900">tuzwa™</span>
+            </Link>
+
+            {/* Navigation */}
+            <nav className="hidden items-center gap-8 md:flex">
+              <Link href="/" className="text-sm font-medium text-gray-700 hover:text-emerald-700">
+                Home
+              </Link>
+              <Link href="/the-challenge" className="text-sm font-medium text-gray-700 hover:text-emerald-700">
+                The Challenge
+              </Link>
+              <Link href="/how-it-works" className="text-sm font-medium text-gray-700 hover:text-emerald-700">
+                How It Works
+              </Link>
+              <Link href="/the-impact" className="text-sm font-medium text-emerald-700 hover:text-emerald-700">
+                The Impact
+              </Link>
+              <Link href="/#about" className="text-sm font-medium text-gray-700 hover:text-emerald-700">
+                About Us
+              </Link>
+            </nav>
+
+            <div className="flex items-center gap-4">
+              <a
+                href="https://facebook.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-gray-600 hover:text-emerald-700 transition-colors"
+              >
+                <Facebook className="h-5 w-5" />
+              </a>
+              <a
+                href="https://twitter.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-gray-600 hover:text-emerald-700 transition-colors"
+              >
+                <Twitter className="h-5 w-5" />
+              </a>
+              <a
+                href="https://instagram.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-gray-600 hover:text-emerald-700 transition-colors"
+              >
+                <Instagram className="h-5 w-5" />
+              </a>
+              <a
+                href="https://linkedin.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-gray-600 hover:text-emerald-700 transition-colors"
+              >
+                <Linkedin className="h-5 w-5" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      {/* Impact Content */}
+      <section className="py-20 bg-white">
+        <div className="mx-auto max-w-7xl px-6">
+          <div className="mb-16 text-center">
+            <h1 className="mb-4 text-5xl font-bold text-emerald-900">THE IMPACT</h1>
+          </div>
+
+          <div className="rounded-2xl bg-white p-8 md:p-12 shadow-md">
+            <div className="flex flex-col lg:flex-row gap-8 items-center">
+              {/* Content - Left Side */}
+              <div className="flex-1 space-y-6">
+                <p className="text-lg leading-relaxed text-gray-700">
+                  Through the tuzwa™ loyalty rewards ecosystem, every refill fuels more than your journey — it fuels
+                  climate action.
+                </p>
+                <p className="text-lg leading-relaxed text-gray-700">
+                  By dedicating a portion of your rewards to tree planting, you help advance goals under the{" "}
+                  <span className="font-semibold text-emerald-700">Paris Agreement</span>,{" "}
+                  <span className="font-semibold text-emerald-700">Kenya's NDCs</span>, the{" "}
+                  <span className="font-semibold text-emerald-700">UN Sustainable Development Goals</span>, and the{" "}
+                  <span className="font-semibold text-emerald-700">African Union's Agenda 2063</span>.
+                </p>
+                <p className="text-lg leading-relaxed text-gray-700">
+                  The initiative also supports global efforts like the{" "}
+                  <span className="font-semibold text-emerald-700">Glasgow Climate Pact</span> and the{" "}
+                  <span className="font-semibold text-emerald-700">UN Decade on Ecosystem Restoration</span>,
+                  reinforcing Kenya's partnerships for a greener future.
+                </p>
+                <div className="mt-8">
+                  <p className="mb-4 text-2xl font-bold text-emerald-900">Every Litre, A Greener Future.</p>
+                  <p className="text-lg text-gray-700">
+                    Together, we can make the Northern Corridor the heartbeat of sustainability in Eastern Africa.
+                  </p>
+                </div>
+              </div>
+
+              {/* Image - Right Side */}
+              <div className="flex-1 flex items-center justify-center">
+                <img
+                  src="/images/spiral-green-road.png"
+                  alt="Spiral green road representing sustainable journey"
+                  className="w-full max-w-md h-auto object-contain"
+                />
+              </div>
+            </div>
+          </div>
+
+          {/* Global Initiatives Grid */}
+          <div className="mt-16 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <div className="rounded-xl bg-emerald-50 p-8 shadow-lg">
+              <h3 className="mb-4 text-xl font-bold text-emerald-900">Paris Agreement</h3>
+              <p className="leading-relaxed text-gray-700">
+                Contributing to global efforts to limit temperature rise and achieve carbon neutrality.
+              </p>
+            </div>
+
+            <div className="rounded-xl bg-emerald-50 p-8 shadow-lg">
+              <h3 className="mb-4 text-xl font-bold text-emerald-900">Kenya's NDCs</h3>
+              <p className="leading-relaxed text-gray-700">
+                Supporting Kenya's Nationally Determined Contributions to reduce greenhouse gas emissions.
+              </p>
+            </div>
+
+            <div className="rounded-xl bg-emerald-50 p-8 shadow-lg">
+              <h3 className="mb-4 text-xl font-bold text-emerald-900">UN SDGs</h3>
+              <p className="leading-relaxed text-gray-700">
+                Advancing multiple Sustainable Development Goals including climate action and life on land.
+              </p>
+            </div>
+
+            <div className="rounded-xl bg-emerald-50 p-8 shadow-lg">
+              <h3 className="mb-4 text-xl font-bold text-emerald-900">African Union Agenda 2063</h3>
+              <p className="leading-relaxed text-gray-700">
+                Aligning with Africa's vision for sustainable development and environmental resilience.
+              </p>
+            </div>
+
+            <div className="rounded-xl bg-emerald-50 p-8 shadow-lg">
+              <h3 className="mb-4 text-xl font-bold text-emerald-900">Glasgow Climate Pact</h3>
+              <p className="leading-relaxed text-gray-700">
+                Supporting commitments to accelerate climate action and phase down fossil fuel emissions.
+              </p>
+            </div>
+
+            <div className="rounded-xl bg-emerald-50 p-8 shadow-lg">
+              <h3 className="mb-4 text-xl font-bold text-emerald-900">UN Decade on Ecosystem Restoration</h3>
+              <p className="leading-relaxed text-gray-700">
+                Participating in the global movement to prevent, halt, and reverse ecosystem degradation.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Partners Section */}
+      <section className="border-t border-gray-200 bg-white py-16">
+        <div className="mx-auto max-w-7xl px-6">
+          <div className="mb-12 text-center">
+            <h2 className="mb-4 text-3xl font-bold text-emerald-900">OUR PARTNERS</h2>
+            <p className="text-lg text-gray-600">Working together to drive sustainable change</p>
+          </div>
+
+          <div className="grid grid-cols-2 gap-8 md:grid-cols-5">
+            <a
+              href="https://trinitynrg.pingit.co.ke/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center rounded-lg bg-gray-50 p-8 shadow-md transition-all hover:bg-emerald-50 hover:shadow-xl"
+            >
+              <div className="h-36 w-36 flex items-center justify-center">
+                <img
+                  src="/images/trinity-energy-logo.png"
+                  alt="Trinity Energy"
+                  className="h-full w-full object-contain"
+                />
+              </div>
+            </a>
+
+            <a
+              href="https://stabexinternational.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center rounded-lg bg-gray-50 p-8 shadow-md transition-all hover:bg-emerald-50 hover:shadow-xl"
+            >
+              <div className="h-36 w-36 flex items-center justify-center">
+                <img
+                  src="/images/stabex-petroleum-logo.png"
+                  alt="Stabex Petroleum"
+                  className="h-full w-full object-contain"
+                />
+              </div>
+            </a>
+
+            <a
+              href="https://www.eastafricangasoil.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center rounded-lg bg-gray-50 p-8 shadow-md transition-all hover:bg-emerald-50 hover:shadow-xl"
+            >
+              <div className="h-36 w-36 flex items-center justify-center">
+                <img src="/images/eagol-logo.png" alt="EAGOL" className="h-full w-full object-contain" />
+              </div>
+            </a>
+
+            <a
+              href="https://leadwaypetroleum.net/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center rounded-lg bg-gray-50 p-8 shadow-md transition-all hover:bg-emerald-50 hover:shadow-xl"
+            >
+              <div className="h-36 w-36 flex items-center justify-center">
+                <img src="/images/leadway-logo.png" alt="Leadway" className="h-full w-full object-contain" />
+              </div>
+            </a>
+
+            <a
+              href="https://petrocityafrica.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center rounded-lg bg-gray-50 p-8 shadow-md transition-all hover:bg-emerald-50 hover:shadow-xl"
+            >
+              <div className="h-36 w-36 flex items-center justify-center">
+                <img src="/images/petrocity-logo.png" alt="Petrocity" className="h-full w-full object-contain" />
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="border-t border-gray-200 bg-emerald-900 py-12 text-white">
+        <div className="mx-auto max-w-7xl px-6">
+          <div className="grid gap-8 md:grid-cols-4">
+            <div className="md:col-span-2">
+              <div className="mb-4 flex items-center gap-2">
+                <span className="font-sans text-3xl font-bold">tuzwa™</span>
+              </div>
+              <p className="mb-4 leading-relaxed text-emerald-100">
+                Transforming fuel loyalty rewards into environmental action. Together, we're planting 10 million trees
+                along the Northern Corridor.
+              </p>
+              <p className="text-sm text-emerald-200">Powered by Sensile Technologies East Africa Ltd</p>
+            </div>
+
+            <div>
+              <h4 className="mb-4 font-bold">Quick Links</h4>
+              <ul className="space-y-2 text-emerald-100">
+                <li>
+                  <Link href="/the-challenge" className="hover:text-white">
+                    The Challenge
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/how-it-works" className="hover:text-white">
+                    How It Works
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/the-impact" className="hover:text-white">
+                    The Impact
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/#about" className="hover:text-white">
+                    About Us
+                  </Link>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 className="mb-4 font-bold">Contact</h4>
+              <ul className="space-y-2 text-emerald-100">
+                <li>change@tuzwa.com</li>
+                <li>+254722953662</li>
+                <li>512 College House, University Way, Nairobi, Kenya</li>
+              </ul>
+            </div>
+          </div>
+
+          <div className="mt-12 border-t border-emerald-800 pt-8 text-center text-sm text-emerald-200">
+            <p>&copy; {new Date().getFullYear()} tuzwa™. All rights reserved.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  )
+}
